@@ -1,0 +1,7 @@
+# tender_horizon_api/.htaccess
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+</IfModule>
+<LimitExcept GET POST PUT DELETE OPTIONS>
+  Require all granted
+</LimitExcept>
